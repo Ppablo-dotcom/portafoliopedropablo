@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Pablo Tarazona - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Pedro Pablo</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#services" class="nav-link">Servicios</a></li>
+                <li><a href="#gallery" class="nav-link">Galería</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="profile-card">
+                    <div class="profile-image">
+                        <img src="fotoperfil.png" alt="Pedro Pablo Tarazona" class="profile-img">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="profile-info">
+                        <h1 class="hero-title">Pedro Pablo Tarazona Serrano</h1>
+                        <p class="hero-subtitle">Administrador de Empresas</p>
+                        <p class="hero-description">Fundador de Poker Room "The Best Bluff"</p>
+                        <div class="hero-tags">
+                            <span class="tag">🎲 Experiencia en Póker</span>
+                            <span class="tag">💼 Gestión Empresarial</span>
+                            <span class="tag">🎯 Estrategia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="floating-cards">
+            <div class="floating-card card-1">♠</div>
+            <div class="floating-card card-2">♥</div>
+            <div class="floating-card card-3">♦</div>
+            <div class="floating-card card-4">♣</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        Soy administrador de empresas, jugador profesional de póker y corredor de apuestas, 
+                        con amplia experiencia en la creación y gestión de espacios de entretenimiento 
+                        alrededor del mundo del póker. Actualmente soy anfitrión de un poker room exclusivo, 
+                        donde combino hospitalidad y estrategia para ofrecer experiencias de juego únicas.
+                    </p>
+                    <p class="about-description">
+                        Además, gestiono plataformas de póker online disponibles 24/7, permitiendo a jugadores 
+                        de cualquier parte del mundo conectarse desde su celular o PC y vivir la emoción de 
+                        las mesas en tiempo real.
+                    </p>
+                    <p class="about-description">
+                        Mi enfoque combina visión empresarial, conocimiento del mercado y pasión por el juego, 
+                        logrando que cada proyecto sea rentable, innovador y atractivo tanto para principiantes 
+                        como para jugadores profesionales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">✨ Servicios que Ofrezco</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="card-title">Gestión de Torneos</h3>
+                    <p class="card-description">Organización de torneos presenciales y online con la máxima calidad y profesionalismo.</p>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="card-title">Administración de Poker Rooms</h3>
+                    <p class="card-description">Gestión estratégica de espacios físicos y digitales para el juego profesional.</p>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="card-title">Consultoría en Apuestas</h3>
+                    <p class="card-description">Asesoría especializada en apuestas deportivas y manejo responsable del riesgo.</p>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="card-title">Experiencias VIP</h3>
+                    <p class="card-description">Creación de experiencias exclusivas para jugadores de alto nivel.</p>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="card-title">Marketing y Fidelización</h3>
+                    <p class="card-description">Desarrollo de estrategias de marketing y fidelización en la industria del juego.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">📸 Recuerdos y Momentos</h2>
+            <p class="gallery-subtitle">Una colección de momentos especiales del poker room y torneos</p>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="tournaments">Torneos</button>
+                <button class="filter-btn" data-filter="poker-room">Poker Room</button>
+                <button class="filter-btn" data-filter="vip">Experiencias VIP</button>
+                <button class="filter-btn" data-filter="memories">Recuerdos</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="tournaments">
+                    <div class="photo-container">
+                        <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=400&h=300&fit=crop" alt="Torneo de Poker" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Torneo "The Best Bluff"</h3>
+                                <p>Final del torneo mensual</p>
+                                <div class="photo-stats">
+                                    <span class="date">Enero 2024</span>
+                                    <span class="participants">24 jugadores</span>
+                                </div>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="view-btn">👁️ Ver</button>
+                                <button class="rate-btn">⭐ Calificar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <div class="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <div class="rating-count">(0 calificaciones)</div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="poker-room">
+                    <div class="photo-container">
+                        <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=400&h=300&fit=crop" alt="Poker Room Interior" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Interior del Poker Room</h3>
+                                <p>Ambiente exclusivo y elegante</p>
+                                <div class="photo-stats">
+                                    <span class="date">Diciembre 2023</span>
+                                    <span class="participants">Sala VIP</span>
+                                </div>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="view-btn">👁️ Ver</button>
+                                <button class="rate-btn">⭐ Calificar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <div class="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <div class="rating-count">(0 calificaciones)</div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="vip">
+                    <div class="photo-container">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="Experiencia VIP" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Noche VIP</h3>
+                                <p>Experiencia exclusiva para jugadores premium</p>
+                                <div class="photo-stats">
+                                    <span class="date">Noviembre 2023</span>
+                                    <span class="participants">8 invitados</span>
+                                </div>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="view-btn">👁️ Ver</button>
+                                <button class="rate-btn">⭐ Calificar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <div class="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <div class="rating-count">(0 calificaciones)</div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="memories">
+                    <div class="photo-container">
+                        <img src="https://images.unsplash.com/photo-1596838132731-3301c3d2b8f7?w=400&h=300&fit=crop" alt="Recuerdo Especial" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Primera Apertura</h3>
+                                <p>El día que abrimos "The Best Bluff"</p>
+                                <div class="photo-stats">
+                                    <span class="date">Agosto 2023</span>
+                                    <span class="participants">Equipo completo</span>
+                                </div>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="view-btn">👁️ Ver</button>
+                                <button class="rate-btn">⭐ Calificar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <div class="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <div class="rating-count">(0 calificaciones)</div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="tournaments">
+                    <div class="photo-container">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop" alt="Torneo Nocturno" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Torneo Nocturno</h3>
+                                <p>Ambiente nocturno con luces especiales</p>
+                                <div class="photo-stats">
+                                    <span class="date">Octubre 2023</span>
+                                    <span class="participants">32 jugadores</span>
+                                </div>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="view-btn">👁️ Ver</button>
+                                <button class="rate-btn">⭐ Calificar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <div class="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <div class="rating-count">(0 calificaciones)</div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="memories">
+                    <div class="photo-container">
+                        <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=400&h=300&fit=crop" alt="Celebración" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Celebración Aniversario</h3>
+                                <p>Un año de "The Best Bluff"</p>
+                                <div class="photo-stats">
+                                    <span class="date">Agosto 2024</span>
+                                    <span class="participants">50+ invitados</span>
+                                </div>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="view-btn">👁️ Ver</button>
+                                <button class="rate-btn">⭐ Calificar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <div class="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <div class="rating-count">(0 calificaciones)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">¡Conectemos!</h2>
+            <p class="contact-subtitle">¿Te interesa conocer más sobre mis servicios? ¡Hagamos que las redes sociales trabajen para ti!</p>
+            
+            <div class="social-cards">
+                <div class="social-card" data-social="instagram">
+                    <div class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>¡Sígueme para ver el detrás de escena de mis torneos!</p>
+                    <button class="social-btn">¡Vamos a Instagram!</button>
+                </div>
+                
+                <div class="social-card" data-social="facebook">
+                    <div class="social-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Facebook</h3>
+                    <p>Únete a mi comunidad de jugadores profesionales</p>
+                    <button class="social-btn">¡Conectemos en Facebook!</button>
+                </div>
+                
+                <div class="social-card" data-social="linkedin">
+                    <div class="social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>Conecta conmigo para oportunidades de negocio</p>
+                    <button class="social-btn">¡Networking profesional!</button>
+                </div>
+                
+                <div class="social-card" data-social="whatsapp">
+                    <div class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>¿Tienes una pregunta? ¡Chatea conmigo directamente!</p>
+                    <button class="social-btn">¡Hablemos por WhatsApp!</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Pedro Pablo Tarazona Serrano. Todos los derechos reservados.</p>
+                <p class="footer-tagline">"The Best Bluff" - Donde la estrategia se encuentra con la excelencia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Social Media Modal -->
+    <div id="socialModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <h3 id="modalTitle">¡Genial!</h3>
+                <p id="modalMessage">¡Me encanta tu interés! Te voy a redirigir a mi perfil para que podamos conectar.</p>
+                <div class="modal-actions">
+                    <button id="confirmSocial" class="btn-primary">¡Perfecto, vamos!</button>
+                    <button id="cancelSocial" class="btn-secondary">Mejor después</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photo Modal -->
+    <div id="photoModal" class="photo-modal">
+        <div class="photo-modal-content">
+            <span class="photo-close">&times;</span>
+            <div class="photo-viewer">
+                <img id="modalPhoto" src="" alt="" class="modal-photo">
+                <div class="photo-details">
+                    <h3 id="modalPhotoTitle"></h3>
+                    <p id="modalPhotoDescription"></p>
+                    <div class="photo-meta">
+                        <span id="modalPhotoDate"></span>
+                        <span id="modalPhotoParticipants"></span>
+                    </div>
+                </div>
+                <div class="photo-rating-modal">
+                    <h4>Califica esta foto</h4>
+                    <div class="modal-stars">
+                        <span class="modal-star" data-rating="1">⭐</span>
+                        <span class="modal-star" data-rating="2">⭐</span>
+                        <span class="modal-star" data-rating="3">⭐</span>
+                        <span class="modal-star" data-rating="4">⭐</span>
+                        <span class="modal-star" data-rating="5">⭐</span>
+                    </div>
+                    <div class="rating-feedback">
+                        <textarea id="ratingComment" placeholder="Deja un comentario sobre esta foto..."></textarea>
+                        <button id="submitRating" class="btn-primary">Enviar Calificación</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
